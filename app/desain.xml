@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="Gemini" version="1.0.0">
+  <diagram name="System Wireframe Upload Arsip" id="UPLOAD_ARSIP_SYS">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="page-container" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="1320" height="1000" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sidebar-bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="240" height="1000" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="sidebar-logo" value="[APP NAME / LOGO]" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="240" height="40" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="menu-item-1" value="[Dashboard]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontColor=#FFFFFF;paddingLeft=20;" vertex="1" parent="1">
+          <mxGeometry x="40" y="130" width="240" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="menu-lbl-1" value="[MASTER DATA]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#999999;fontStyle=1;paddingLeft=20;" vertex="1" parent="1">
+          <mxGeometry x="40" y="180" width="240" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="menu-item-2" value="[Kategori Arsip]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontColor=#FFFFFF;paddingLeft=20;" vertex="1" parent="1">
+          <mxGeometry x="40" y="210" width="240" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="menu-item-3" value="[Manajemen User]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontColor=#FFFFFF;paddingLeft=20;" vertex="1" parent="1">
+          <mxGeometry x="40" y="250" width="240" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="menu-item-4" value="[Log Aktivitas]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontColor=#FFFFFF;paddingLeft=20;" vertex="1" parent="1">
+          <mxGeometry x="40" y="290" width="240" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="menu-lbl-2" value="[MANAGEMENT]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#999999;fontStyle=1;paddingLeft=20;" vertex="1" parent="1">
+          <mxGeometry x="40" y="340" width="240" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="menu-arsip-active" value="[Data Arsip]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#666666;strokeColor=none;fontColor=#FFFFFF;align=left;paddingLeft=20;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="50" y="370" width="220" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="user-profile-bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#222222;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="40" y="900" width="240" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="user-avatar" value="[Img]" style="ellipse;whiteSpace=wrap;html=1;fillColor=#666666;strokeColor=none;fontColor=#FFFFFF;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="60" y="920" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="user-name" value="[User Name]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="915" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="logout-btn" value="[Logout Icon] Logout" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="60" y="980" width="150" height="30" as="geometry" />
+        </mxCell>
+
+        <mxCell id="header-back" value="←" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="60" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="header-title" value="[Page Title: Upload New Archive]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="350" y="60" width="400" height="30" as="geometry" />
+        </mxCell>
+
+        <mxCell id="form-card" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;" vertex="1" parent="1">
+          <mxGeometry x="310" y="120" width="800" height="850" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl-1" value="[Label: Archive Code]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="340" y="150" width="350" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="inp-1" value="[Input Text Placeholder]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;fontColor=#999999;align=left;paddingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="340" y="175" width="350" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-2" value="[Label: Document Date]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="730" y="150" width="350" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="inp-2" value="[dd/mm/yyyy]   [Icon]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;fontColor=#999999;align=left;paddingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="730" y="175" width="350" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl-3" value="[Label: Sender/Origin]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="340" y="240" width="350" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="inp-3" value="[Input Text Placeholder]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;fontColor=#999999;align=left;paddingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="340" y="265" width="350" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-4" value="[Label: Recipient/Destination]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="730" y="240" width="350" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="inp-4" value="[Input Text Placeholder]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;fontColor=#999999;align=left;paddingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="730" y="265" width="350" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl-5" value="[Label: Document Title]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="340" y="330" width="740" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="inp-5" value="[Input Text Placeholder]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;fontColor=#999999;align=left;paddingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="340" y="355" width="740" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl-6" value="[Label: Category]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="340" y="420" width="740" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="inp-6" value="[Select Dropdown] [v]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;fontColor=#999999;align=left;paddingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="340" y="445" width="740" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl-7" value="[Label: Visibility]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="340" y="510" width="740" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="inp-7" value="[Select Dropdown] [v]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;fontColor=#999999;align=left;paddingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="340" y="535" width="740" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl-8" value="[Label: Description/Notes]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="340" y="600" width="740" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="inp-8" value="[Text Area Placeholder...]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;fontColor=#999999;align=left;paddingLeft=10;verticalAlign=top;paddingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="340" y="625" width="740" height="80" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl-9" value="[Label: Upload File]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="340" y="730" width="740" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="upload-area" value="[Icon]&lt;br&gt;&lt;b&gt;[Upload/Drag &amp; Drop Text]&lt;/b&gt;&lt;br&gt;&lt;font size=&quot;1&quot; color=&quot;#999999&quot;&gt;[File Type/Size Info]&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#CCCCCC;dashed=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="340" y="755" width="740" height="100" as="geometry" />
+        </mxCell>
+
+        <mxCell id="btn-cancel" value="[Btn Cancel]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;fontColor=#333333;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="840" y="890" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="btn-save" value="[Btn Save]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="960" y="890" width="120" height="40" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

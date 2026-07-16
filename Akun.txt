@@ -1,0 +1,7 @@
+
+admin@gmail.com / admin123
+pimpinan@gmail.com / pimpinan123
+user2@gmail.com / user2123
+
+Jalankan app: php artisan serve
+reset ulang isi data: php artisan migrate:fresh --seed
