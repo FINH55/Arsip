@@ -106,10 +106,7 @@ class ArchiveController extends Controller
      */
     public function create()
     {
-        if (auth()->user()->isPimpinan()) {
-            abort(403, 'Anda tidak memiliki hak akses untuk membuat arsip baru.');
-        }
-
+        // Akses Pimpinan Diizinkan (Validasi dicopot)
         $categories = Category::all();
 
         return view('admin.archives.create', compact('categories'));
@@ -120,10 +117,7 @@ class ArchiveController extends Controller
      */
     public function store(Request $request)
     {
-        if (auth()->user()->isPimpinan()) {
-            abort(403, 'Anda tidak memiliki hak akses untuk membuat arsip baru.');
-        }
-
+        // Akses Pimpinan Diizinkan (Validasi dicopot)
         $validated = $request->validate([
             'archive_code' => 'required|string|unique:archives,archive_code',
             'title' => 'required|string|max:255',
@@ -175,10 +169,7 @@ class ArchiveController extends Controller
      */
     public function edit(Archive $archive)
     {
-        if (auth()->user()->isPimpinan()) {
-            abort(403, 'Anda tidak memiliki hak akses untuk mengedit arsip.');
-        }
-
+        // Akses Pimpinan Diizinkan (Validasi dicopot)
         $categories = Category::all();
 
         return view('admin.archives.edit', compact('archive', 'categories'));
@@ -189,10 +180,7 @@ class ArchiveController extends Controller
      */
     public function update(Request $request, Archive $archive)
     {
-        if (auth()->user()->isPimpinan()) {
-            abort(403, 'Anda tidak memiliki hak akses untuk mengupdate arsip.');
-        }
-
+        // Akses Pimpinan Diizinkan (Validasi dicopot)
         $validated = $request->validate([
             'archive_code' => 'required|string|unique:archives,archive_code,' . $archive->id,
             'title' => 'required|string|max:255',
@@ -238,10 +226,7 @@ class ArchiveController extends Controller
      */
     public function destroy(Archive $archive)
     {
-        if (auth()->user()->isPimpinan()) {
-            abort(403, 'Anda tidak memiliki hak akses untuk menghapus arsip.');
-        }
-
+        // Akses Pimpinan Diizinkan (Validasi dicopot)
         // Soft delete handles the record, file remains for now (or force delete to remove file)
         $archive->delete();
 

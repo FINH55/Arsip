@@ -8,6 +8,9 @@
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     
+    <!-- Alpine.js (Untuk Handle Buka-Tutup Menu Mobile) -->
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     
@@ -18,13 +21,31 @@
         .hover-bg-nu-dark:hover { background-color: #00b7ff; }
     </style>
 </head>
-<body class="bg-gray-50">
+<body class="bg-gray-50" x-data="{ mobileMenuOpen: false }">
 
-    <div class="flex h-screen overflow-hidden">
-        <!-- Sidebar -->
-        <aside class="w-64 bg-nu-green text-white hidden md:flex flex-col">
-            <div class="p-6 flex items-center justify-center border-b border-white/10">
+    <div class="flex h-screen overflow-hidden relative">
+        
+        <!-- Backdrop Overlay untuk Mobile saat Sidebar Terbuka -->
+        <div x-show="mobileMenuOpen" 
+             x-transition:enter="transition ease-out duration-200"
+             x-transition:enter-start="opacity-0"
+             x-transition:enter-end="opacity-100"
+             x-transition:leave="transition ease-in duration-150"
+             x-transition:leave-start="opacity-100"
+             x-transition:leave-end="opacity-0"
+             class="fixed inset-0 bg-black/50 z-40 md:hidden" 
+             @click="mobileMenuOpen = false"></div>
+
+        <!-- Sidebar (Responsif Mobile & Desktop) -->
+        <aside :class="mobileMenuOpen ? 'flex' : 'hidden'" 
+               class="w-64 bg-nu-green text-white md:flex flex-col fixed inset-y-0 left-0 z-50 md:relative transform md:transform-none transition-transform duration-200">
+            
+            <div class="p-6 flex items-center justify-between border-b border-white/10">
                 <h1 class="text-xl font-bold tracking-wider">E-ARSIP Desa Wanayasa</h1>
+                <!-- Tombol Close Sidebar Khusus Mobile -->
+                <button @click="mobileMenuOpen = false" class="text-white md:hidden focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
             </div>
             
             <nav class="flex-1 overflow-y-auto py-4">
@@ -73,25 +94,26 @@
                     </div>
                 </div>
             </div>
+            
             <div class="px-4 py-4 mt-auto">
-        <form action="{{ route('logout') }}" method="POST">
-            @csrf
-            <button type="submit" class="flex items-center w-full px-4 py-2.5 rounded-lg text-red-200 hover:text-white hover:bg-red-500/20 transition-colors">
-                <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"></path></svg>
-                <span class="font-medium">Logout</span>
-            </button>
-        </form>
-    </div>
-</aside>
+                <form action="{{ route('logout') }}" method="POST">
+                    @csrf
+                    <button type="submit" class="flex items-center w-full px-4 py-2.5 rounded-lg text-red-200 hover:text-white hover:bg-red-500/20 transition-colors">
+                        <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"></path></svg>
+                        <span class="font-medium">Logout</span>
+                    </button>
+                </form>
+            </div>
+        </aside>
 
-
-        <!-- Main Content -->
+        <!-- Main Content Area -->
         <div class="flex-1 flex flex-col overflow-hidden">
-            <!-- Top Header (Mobile Only / Utility) -->
-            <header class="bg-white shadow-sm border-b md:hidden flex items-center justify-between p-4">
+            <!-- Top Header (Mobile Only) -->
+            <header class="bg-white shadow-sm border-b md:hidden flex items-center justify-between p-4 z-30">
                 <h1 class="text-nu-green font-bold text-lg">E-ARSIP Desa Wanayasa</h1>
-                <button class="text-gray-600 focus:outline-none">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                <!-- Tombol Hamburger Menu Mobile -->
+                <button @click="mobileMenuOpen = true" class="text-gray-600 focus:outline-none p-1">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
                 </button>
             </header>
 

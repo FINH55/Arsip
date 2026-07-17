@@ -4,7 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>User Portal - E Arsip Desa Wanayasa</title>
+    
+    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Alpine.js (Untuk Handle Menu Mobile) -->
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
         body { font-family: 'Outfit', sans-serif; }
@@ -13,11 +19,25 @@
         .text-nu-green { color: #00b7ff }
     </style>
 </head>
-<body class="bg-gray-100 font-sans antialiased">
-    <div class="min-h-screen flex flex-col md:flex-row">
+<body class="bg-gray-100 font-sans antialiased" x-data="{ mobileMenuOpen: false }">
+    <div class="min-h-screen flex flex-col md:flex-row relative overflow-x-hidden">
+        
+        <!-- Backdrop Overlay untuk Mobile saat Sidebar Terbuka -->
+        <div x-show="mobileMenuOpen" 
+             x-transition:enter="transition ease-out duration-200"
+             x-transition:enter-start="opacity-0"
+             x-transition:enter-end="opacity-100"
+             x-transition:leave="transition ease-in duration-150"
+             x-transition:leave-start="opacity-100"
+             x-transition:leave-end="opacity-0"
+             class="fixed inset-0 bg-black/50 z-40 md:hidden" 
+             @click="mobileMenuOpen = false"></div>
+
         <!-- Sidebar -->
-        <aside class="w-full md:w-64 bg-nu-green text-white flex-shrink-0 md:h-screen sticky top-0 md:flex flex-col hidden">
-            <div class="p-6 border-b border-white/10">
+        <aside :class="mobileMenuOpen ? 'flex' : 'hidden'"
+               class="w-64 bg-nu-green text-white flex-shrink-0 md:h-screen md:sticky md:top-0 md:flex flex-col fixed inset-y-0 left-0 z-50 transform md:transform-none transition-transform duration-200">
+            
+            <div class="p-6 border-b border-white/10 flex items-center justify-between">
                 <div class="flex items-center gap-3">
                     <div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center text-nu-green font-bold text-xl">U</div>
                     <div>
@@ -25,6 +45,10 @@
                         <span class="text-xs text-green-200 uppercase tracking-widest">Portal User</span>
                     </div>
                 </div>
+                <!-- Tombol Close Sidebar Khusus Mobile -->
+                <button @click="mobileMenuOpen = false" class="text-white md:hidden focus:outline-none p-1">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
             </div>
 
             <nav class="flex-1 px-4 py-6 space-y-1 overflow-y-auto">
@@ -83,9 +107,13 @@
         </aside>
 
         <!-- Mobile Header (Visible only on small screens) -->
-        <div class="md:hidden bg-nu-green text-white p-4 flex justify-between items-center">
+        <div class="md:hidden bg-nu-green text-white p-4 flex justify-between items-center z-30 shadow-md">
             <span class="font-bold">Portal User</span>
-            <button class="text-white" onclick="document.querySelector('aside').classList.toggle('hidden');">Menu</button>
+            <!-- Tombol Hamburger Menu Mobile -->
+            <button class="text-white focus:outline-none p-1 flex items-center gap-1" @click="mobileMenuOpen = true">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                <span class="text-sm font-medium">Menu</span>
+            </button>
         </div>
 
         <!-- Main Content -->

@@ -81,6 +81,22 @@ class PortalController extends Controller
             'downloaded_at' => now(),
         ]);
 
-        return Storage::download($archive->file_path, $archive->archive_code . ' - ' . $archive->title . '.' . pathinfo($archive->file_path, PATHINFO_EXTENSION));
+        // --- BAGIAN YANG DIUBAH MULAI DARI SINI ---
+        
+        // 1. Tentukan path file langsung ke folder public/storage
+        $filePath = public_path('storage/' . $archive->file_path);
+
+        // 2. Cek apakah file fisiknya ada di server sebelum di-download
+        if (!file_exists($filePath)) {
+            return redirect()->back()->with('error', 'File tidak ditemukan di server.');
+        }
+
+        // 3. Return response download (tetap mengembalikan data download)
+        return response()->download(
+            $filePath, 
+            $archive->archive_code . ' - ' . $archive->title . '.' . pathinfo($archive->file_path, PATHINFO_EXTENSION)
+        );
+        
+        // --- BAGIAN YANG DIUBAH SELESAI ---
     }
 }
